@@ -1,0 +1,1 @@
+I am an Information Technology student passionate about exploring new technologies, especially Artificial Intelligence and software development. I am a curious learner, creative thinker, and aspiring problem solver who loves turning innovative ideas into practical solutions.
